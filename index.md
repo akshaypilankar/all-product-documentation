@@ -21,3 +21,9 @@
 - [Support](art-fill/support.md)
 - [Terms of Use](art-fill/terms-of-use.md)
 - [Privacy Policy](art-fill/privacy-policy.md)
+
+## ShiftOnce: Staff Schedule
+
+- [Support](shiftonce/support.md)
+- [Terms of Use](shiftonce/terms-of-use.md)
+- [Privacy Policy](shiftonce/privacy-policy.md)
