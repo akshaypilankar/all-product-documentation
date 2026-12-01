@@ -16,7 +16,7 @@ Want to look around first? On the first screen, tap **Try with a sample team**.
 
 ## Sharing with your team
 
-Sharing needs the workplace's owner to have a plan. In **Settings**, under **Your plan**, tap **Choose a plan** to see the yearly plan (first month free) and the one-time purchase. Then, under **Sharing**, sign in with Apple and tap **Turn on sharing**. Your workplace is copied to the ShiftOnce server so staff and other managers can see it.
+Sharing needs the workplace's owner to have a plan. In **Settings**, first sign in with Apple under **Account**. Then, under **Your plan**, tap **Choose a plan** to see the yearly plan (first month free) and the one-time purchase. Then, under **Sharing**, tap **Turn on sharing**. Your workplace is copied to the ShiftOnce server so staff and other managers can see it.
 
 One plan covers every workplace you share, up to 5, each with up to 100 active staff. Other managers and your staff never pay.
 
@@ -69,7 +69,7 @@ ShiftOnce limits how fast requests can be made, to protect everyone's workplace.
 
 If the free month or yearly plan ends (a yearly plan gets 3 extra days in case Apple's renewal notice is late), or a purchase is refunded, and there is no one-time purchase, the owner's shared workplaces become read-only on the server. Nothing is deleted at that point.
 
-- **Managers** see "Your plan has ended" (owner) or "This workplace's plan has ended. Ask the owner." (other managers) in the **Schedule** tab, with **See plans**. You can still plan and export on your own device. You cannot publish, share edits, invite managers, change the staff link, approve staff or requests, or post.
+- **Managers** see "This workplace is read-only until you choose a plan." (owner) or "This workplace is read-only until its owner has a plan; ask the owner." (other managers) in the **Schedule** tab, with **See plans** for the owner. You can still plan and export on your own device. You cannot publish, share edits, invite managers, change the staff link, approve staff or requests, or post.
 - **Staff** still see the schedule already published, and their calendar link keeps working. They cannot join, send requests, change availability, or clock in and out until the plan is renewed.
 - **To fix it,** the owner renews or buys on the plan screen, or taps **Restore Purchases**. Everything works again straight away.
 - **After 12 months** with no plan, the workplace is removed from the server with everything in it. Managers get a notification 30 days and again 7 days before. Each manager's device keeps its own copy.
@@ -85,7 +85,7 @@ Bought the one-time purchase while a yearly plan was running? Apple does not can
 
 ## Deleting your data
 
-- **Manager account:** **Settings › Account › Delete account**. You confirm with Apple first, and ShiftOnce then asks Apple to stop Sign in with Apple for ShiftOnce. If Apple cannot be reached, your account is still deleted and the app shows how to do it yourself: **Settings › your name › Sign-In & Security › Sign in with Apple › ShiftOnce › Stop Using**. If you own shared workplaces, deleting your account deletes them from the server for every manager; make another manager the owner first (**Settings › Sharing**) if others should keep them. Everything on your device stays.
+- **Manager account:** **Settings › Delete account** (its own section, below Account). You confirm with Apple first, and ShiftOnce then asks Apple to stop Sign in with Apple for ShiftOnce. If Apple cannot be reached, your account is still deleted and the app shows how to do it yourself: **Settings › your name › Sign-In & Security › Sign in with Apple › ShiftOnce › Stop Using**. If you own shared workplaces, deleting your account deletes them from the server for every manager; make another manager the owner first (**Settings › Sharing**) if others should keep them. Everything on your device stays.
 - **Your plan after deleting your account:** deleting does not cancel a yearly plan. If you sign in again with the same Apple Account, tap **Restore Purchases** and your purchase comes back.
 - **Stop sharing a workplace:** owner only, **Settings › Sharing › Stop sharing**. This deletes the shared copy from the server, including staff devices, requests and clocked time; your device keeps its copy. Export clocked time first if you need it.
 - **Delete a workplace everywhere:** at the bottom of **Settings**, the button that reads "Delete" with the workplace's name and "for everyone", for example **Delete Corner Cafe for everyone**.

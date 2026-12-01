@@ -38,7 +38,7 @@ When the owner of a workplace turns on sharing, the workplace is copied to our s
 | An Apple sign-in id: a code Apple gives us that identifies you to ShiftOnce only. It is not your Apple Account email | To recognise you when you sign in | Until you delete your account |
 | A display name. The app suggests the name Apple shares at sign-in (we ask Apple for your name, never your email), and you can change it | So other managers see who published or approved something | Until you delete your account |
 | Which workplaces you belong to and your role | To give you access | Until you leave the workplace, it is deleted, or you delete your account |
-| Sign-in sessions, stored only in scrambled (hashed) form | To keep you signed in | 180 days from sign-in, or until you sign out or delete your account |
+| Sign-in sessions | To keep you signed in | 180 days from sign-in, or until you sign out or delete your account |
 | A push notification address for your device, from Apple | To send you notifications | Until you sign out or the session ends |
 | For an owner who buys: Apple's original transaction id, the product, when it was bought, when it runs out, whether it is in its free month, and when it was refunded or revoked. Never Apple's signed purchase record or any payment details | To check that the plan is active | Until you delete your account |
 
@@ -54,7 +54,7 @@ When the owner of a workplace turns on sharing, the workplace is copied to our s
 | Which staff have opened each published week | The "seen" status | Until that week reaches 99 days, or the person has no device left or is removed |
 | Posts from managers and who has read them | Announcements | 13 weeks after posting; at most 50 live posts |
 | Shift reminder texts, such as "Shift at 9:00" | To send reminders | Until 8 days after the week starts |
-| Manager invite codes, stored only in hashed form | To let a new manager join | Until they expire, after 7 days |
+| Manager invite codes | To let a new manager join | Until they expire, after 7 days |
 
 ### About staff
 
@@ -63,12 +63,12 @@ Staff do not create an account or sign in. When a staff member joins, their phon
 | What | Why | How long |
 | --- | --- | --- |
 | The name the staff member types when joining | So a manager can recognise and approve them | Until the device leaves or is removed, or 400 days after it last contacted our server |
-| A hashed form of the device key, the type of device (web or iPhone app), and when they asked to join | To let that device see the schedule and send requests | As above |
+| A key for the device, the type of device (web or iPhone app), and when they asked to join | To let that device see the schedule and send requests | As above |
 | A push notification address, from Apple or the browser's push service, if notifications are on | To send notifications | As above, or until notifications are turned off or the push service says the address no longer works |
 | Requests: taking, offering and trading shifts, and time off (dates and a type: Holiday, Personal or Other) | So managers can decide on them | 13 weeks after the request closes or expires. Approved time off is kept 400 days after the decision, and time off never decided 400 days after its last day, to show "days taken this year" |
 | Recurring weekly times the person cannot work | To show warnings to managers | Until changed, or until the person has no device left or is removed |
 | Whether the person wants shift reminders | To send or skip reminders | As above |
-| A private calendar file of the person's own shifts, and a hashed form of its link | The calendar feed | Until turned off, or until the person has no device left or is removed |
+| A private calendar file of the person's own shifts, and its link | The calendar feed | Until turned off, or until the person has no device left or is removed |
 | Clock entries: clock-in, break and clock-out times as stamped by our server; the phone's own time, kept beside it only when a tap was sent late and within the last 12 hours; the result of the on-site check; manager approval; and every manager correction with the original value and who made it | The time clock | 13 weeks after clock-in. These are the business's records, so they are kept for those 13 weeks even if the person is removed |
 
 Time-off requests have no free-text reason, so health details are not asked for.
@@ -113,12 +113,7 @@ The staff web page, which can be installed on a phone's home screen, does not us
 
 ## Security
 
-We take the precautions we reasonably can to make ShiftOnce as safe as possible. In particular:
-
-- Information travels over encrypted connections, and our hosting provider encrypts it at rest.
-- Sign-in sessions, staff device keys, invite codes and calendar links are stored only in hashed form. The staff link's code is the exception: it is kept readable as well, so a manager can show the link again. It only lets someone ask to join; a manager must still approve them.
-- Our server's logs never contain addresses, keys, names or message content, and per-request logging is off.
-- Requests are rate limited to slow down guessing and abuse.
+We take the precautions we reasonably can to make ShiftOnce as safe as possible. For security reasons we do not publish the details of those measures.
 
 No system is perfectly secure. What we are and are not responsible for is set out in the [terms of use](terms-of-use.md).
 
@@ -128,11 +123,11 @@ No system is perfectly secure. What we are and are not responsible for is set ou
 | --- | --- |
 | Cloudflare, Inc. | Hosts our server, database and the staff web page |
 | Apple | Sign in with Apple, App Store purchases (Apple tells our server when a plan renews, ends or is refunded) and notifications to iPhone and iPad |
-| Browser push services run by Google, Mozilla, Apple and Microsoft | Deliver notifications to the web page. These messages are encrypted so the push service cannot read them |
+| Browser push services run by Google, Mozilla, Apple and Microsoft | Deliver notifications to the web page. The push service cannot read their content |
 
 Notifications to the iPhone app pass through Apple and carry a short text, such as a name and "asked to join your team", or "4 shifts this week". They never include a time-off type, the body of a post, or anything staff typed except a display name.
 
-**IP addresses.** Like any website, our hosting provider handles your device's IP address to deliver each request. Our server does not store it. To limit abuse, a hashed form of the address is used as a counter key by Cloudflare's rate limiter, which counts requests over periods of up to one minute. Cloudflare handles network data under its own privacy policy.
+**IP addresses.** Like any website, our hosting provider handles your device's IP address to deliver each request and to protect the service from abuse. Our server does not store it. Cloudflare handles network data under its own privacy policy.
 
 ## Where information is stored
 

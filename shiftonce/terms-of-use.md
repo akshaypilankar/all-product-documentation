@@ -2,7 +2,7 @@
 
 *Effective 23 November 2026*
 
-ShiftOnce is made by Akshay Pilankar ("we", "us"). It helps a business plan staff shifts, share the schedule with its team, handle shift and time-off requests, post announcements and record clocked time. These terms cover the ShiftOnce app for iPhone and iPad, the staff web page at shiftonce.msme-connect.com and the server behind them.
+ShiftOnce is made by Akshay Pilankar, an individual developer based in Mumbai, India ("we", "us"). It helps a business plan staff shifts, share the schedule with its team, handle shift and time-off requests, post announcements and record clocked time. These terms cover the ShiftOnce app for iPhone and iPad, the staff web page at shiftonce.msme-connect.com and the server behind them.
 
 Your licence to use the app comes from Apple's [Licensed Application End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) (the "Standard EULA"). These terms add what is specific to ShiftOnce. Where the two differ about the licence to the app itself, the Standard EULA applies.
 
@@ -10,9 +10,9 @@ These terms are published at [shiftonce.msme-connect.com/terms](https://shiftonc
 
 ## Agreeing to these terms
 
-Using ShiftOnce means agreeing to these terms. If you do not agree, do not use ShiftOnce.
+By downloading, installing, opening or using ShiftOnce in any way, you agree to these terms. No signature or separate confirmation is needed. If you do not agree, do not use ShiftOnce.
 
-- **Businesses.** A business that shares a workplace through ShiftOnce accepts these terms for itself. The person who shares it confirms they may do so for the business. The business is responsible for telling its staff that it uses ShiftOnce.
+- **Businesses.** A business that shares a workplace through ShiftOnce accepts these terms for itself. The person who shares it confirms they have the authority to accept these terms for the business. The business is responsible for telling its staff that it uses ShiftOnce.
 - **Staff.** A staff member who joins a workplace with its staff link uses ShiftOnce under these terms and the [privacy policy](privacy-policy.md), as far as they apply to a staff member. Sections on acceptable use, the time clock and notifications apply to staff. Sections on paying do not.
 
 If these terms change, the new version is posted at the address above with a new effective date. For a significant change, we give notice before it takes effect, on the [support page](support.md) and, where we can, in the app. Using ShiftOnce after a change takes effect means you accept the new terms.
@@ -59,13 +59,16 @@ When you buy the one-time purchase, we guarantee that the staff link for your wo
 - **After the 5 years.** Your one-time purchase stays unlocked, and the staff link keeps working for as long as we run the service. What ends after 5 years is the guarantee, not your access.
 - **If we ever shut the service down,** we will give at least 6 months' notice on the support page and, where we can, in the app. During that time you can export your schedules and clocked time. After shutdown, the planning app keeps working on your own devices: you can still build, print and export schedules. Shared features (the staff link, notifications, syncing between managers and the time clock) stop.
 
-The one-time purchase does not promise that the shared service will run without end. The promise is the 5-year guarantee above.
+- **If we cannot meet the guarantee.** If the staff link for your workplaces stops working for good within the 5 years, for a reason within our control, write to us at the address under Contact. We will either restore it or refund the part of what you paid for the one-time purchase that matches the time left of the 5 years, counted in whole months. That refund is your only remedy, and our whole liability, for the guarantee.
+- **What is not a failure of the guarantee.** Ordinary outages and maintenance; a workplace that is read-only, suspended or deleted under these terms; a staff link the business itself replaced or turned off; and events outside our reasonable control.
+
+The one-time purchase does not promise that the shared service will run without end. The promise is the 5-year guarantee above, and nothing more.
 
 ## Limits
 
 - Up to 100 active staff per workplace, up to 20 managers per workplace, and up to 5 shared workplaces per owner.
 - The server keeps weekly schedules for 99 days from the start of each week (about 13 weeks), and requests, posts and clock entries for 13 weeks. Approved time off is kept for 400 days. Older weeks stay on manager devices that already had them, and in exports.
-- Requests to the server are rate limited to protect the service. If you hit a limit, the app or page asks you to try again later. A person can start up to 20 clock entries a day; breaks and clock-outs are never refused.
+- To protect the service, the server limits how often it can be called. If you hit a limit, the app or page asks you to try again later. A person can start up to 20 clock entries a day; breaks and clock-outs are never refused.
 - Other technical limits apply, such as the size of a schedule and the number of open requests. The app tells you if you reach one.
 
 ## Acceptable use
@@ -91,9 +94,9 @@ ShiftOnce is a scheduling tool.
 ## The time clock
 
 - The time clock records what staff tapped, stamped with our server's time when the tap arrives. It is not a payroll system.
-- If a tap was made without signal and sent later, the phone's own time is kept beside the server's time (only within the last 12 hours) and the entry shows "Sent late" for a manager to check. The server's time is never replaced.
+- If a tap was made without signal and sent later, the phone's own time is kept beside the server's time and the entry shows "Sent late" for a manager to check. The server's time is never replaced.
 - An entry still open 16 hours after clock-in shows "no clock-out". Nothing is guessed; a manager adds the clock-out time.
-- The on-site check (location or code) labels an entry. It is a deterrent, not proof. It can be wrong, for example indoors or if a phone's location is faked, and it never stops anyone clocking in.
+- The on-site check (location or code) labels an entry. It is a deterrent, not proof. It can be wrong, and it never stops anyone clocking in.
 - Every manager correction keeps the original value and who changed it, and the staff member can see it. Entries made by staff can be corrected but not deleted.
 - Our server keeps clock entries for 13 weeks only, including those of people who have been removed. **Keep your own records**, for example by exporting clocked time, for as long as your law requires.
 - Disagreements about hours worked or pay are between the business and its staff.
@@ -114,31 +117,57 @@ We may change features over time. We will not remove a core shared feature you p
 
 Your schedules and staff information stay yours. You let us store, copy and send them only as needed to run ShiftOnce for you. How we handle personal information for a business is set out in the data processing terms below and in the [privacy policy](privacy-policy.md).
 
-## Security and what we are not responsible for
+## Security, and what we are not responsible for
 
-**Our commitment.** Keeping your information safe matters to us. We design, build and test ShiftOnce with security in mind, and we take the precautions we reasonably can to make it as safe as possible. The main ones are described below.
+**Our commitment.** Keeping your information safe matters to us. We design, build and test ShiftOnce with security in mind, and we take the precautions we reasonably can to make it as safe as possible. For security reasons we do not publish the details of those measures. This statement is not a warranty or a guarantee of any result.
 
-**What we do.** We hold as little as we can: no email addresses, phone numbers, passwords, staff location coordinates, photos, biometrics, pay details or IP addresses. Information travels over encrypted connections and is stored by our hosting provider, Cloudflare, which encrypts it at rest. Sign-in sessions, staff device keys, invite codes and calendar links are stored only in scrambled (hashed) form. The server checks every request against who is asking: staff see only their own workplace's published schedule, and nothing at all until a manager approves them. Requests are rate limited, and the server's logs hold no addresses, keys, names or content.
-
-**No system is perfectly secure.** We cannot promise that ShiftOnce will never be attacked, breached, unavailable or lose data.
+**No system is perfectly secure.** Despite these precautions, no app, server or network can be made completely secure. We do not promise that ShiftOnce will never be attacked, breached, unavailable or lose data. **You use ShiftOnce knowing this, and at your own risk.**
 
 **Your part.** The business decides what information goes into ShiftOnce and is responsible for it. It is also responsible for its own devices and Apple Accounts, for who holds its staff link and invite codes, for which people it approves, for removing people who leave, and for keeping its own copies of records it needs.
 
-**What we are not responsible for.** To the fullest extent the law allows, we are not liable for any loss or harm arising from:
+**What we are not responsible for.** To the fullest extent the law allows, we are not liable to you or to anyone else for any loss, damage, cost or claim of any kind arising from or connected with:
 
-- unauthorised access to ShiftOnce, to our hosting, or to your devices or accounts;
-- attacks on the service, or the leak or disclosure of information held in it;
-- outages, or the loss or corruption of data;
+- unauthorised access to or use of ShiftOnce, our hosting, or your devices or accounts;
+- any attack on the service, whatever its form;
+- the leak, disclosure, theft, alteration, loss or corruption of information held in or sent through ShiftOnce;
+- outages, delays, errors, or notifications that are late or do not arrive;
+- anything done or not done by Apple, Cloudflare, a push service, a network operator or any other third party;
+- anything a business, its managers or its staff do or fail to do with ShiftOnce, including what they put into it, who they give access to, and the schedules, time records and pay they base on it.
 
-including indirect or consequential loss, such as lost profits, lost time, missed or uncovered shifts, wage or pay claims, fines or penalties. Where the law does not allow us to exclude liability entirely, the limit in the next section applies.
+This applies whatever the cause and whatever the legal basis of the claim (contract, negligence or any other wrong, statute or otherwise), and even if we were told the loss was possible. It covers direct, indirect, incidental, special and consequential loss, including lost profits, revenue, business, goodwill, data or time, missed or uncovered shifts, wage or pay claims, fines and penalties. Where the law does not allow us to exclude liability entirely, the limit under "Limit of liability" applies.
 
-**The limits of this section.** Nothing in these terms excludes or limits liability that the law does not allow to be excluded or limited, such as liability for fraud, or for death or personal injury caused by negligence. Nothing takes away duties the law puts on us, for example under data protection law, or rights a person has under the law where they live.
+**The limits of this section.** Nothing in these terms excludes or limits liability that the law does not allow to be excluded or limited, such as liability for fraud, or for death or personal injury caused by negligence. Nothing takes away duties the law puts on us that cannot be set aside by agreement, for example under data protection law, or rights a person has under the law where they live that cannot be given up by agreement.
 
-## Liability
+## No warranties
 
-ShiftOnce is provided "as is", to the extent the law allows.
+**ShiftOnce is provided "as is" and "as available". To the fullest extent the law allows, we give no warranties, conditions or promises of any kind, whether express, implied or set by statute, including any implied warranty of merchantability, satisfactory quality, fitness for a particular purpose, accuracy or non-infringement, and any promise that ShiftOnce will be secure, uninterrupted or free of errors.**
 
-To the extent the law allows, and subject to "The limits of this section" above, our total liability to you for all claims about ShiftOnce, whatever their basis, is limited to the amount you paid us for ShiftOnce in the 12 months before the event that led to the claim. We are not liable for indirect or consequential loss.
+The only promises we make are the ones written out in these terms.
+
+## Limit of liability
+
+**To the fullest extent the law allows, and subject to "The limits of this section" above, our total liability to you for all claims about ShiftOnce taken together, whatever their basis, is limited to the greater of (a) the amount you paid us for ShiftOnce in the 12 months before the event that led to the claim and (b) US $30.** Having more than one claim does not raise this limit.
+
+ShiftOnce is priced low, and offered to staff at no charge, on the basis of these exclusions and this limit.
+
+## Disputes between a business and its staff
+
+We are not a party to the relationship between a business and the people who work for it. We are not anyone's employer, agent, payroll provider or record keeper. Any disagreement about schedules, hours, breaks, time off, pay, records or how a business uses ShiftOnce is between the business and its staff, and neither will bring a claim against us about it.
+
+## Claims brought against us because of you
+
+A business that uses ShiftOnce agrees to cover us for any claim, loss or reasonable cost (including legal fees) that we face because of:
+
+- information the business, its managers or its staff put into ShiftOnce;
+- the way the business uses ShiftOnce, including its schedules, time records and pay;
+- a dispute between the business and its staff, or between the business and anyone else;
+- the business, its managers or its staff breaking these terms or the law.
+
+This does not apply to the extent a claim was caused by our own fraud or deliberate wrongdoing.
+
+## Events outside our control
+
+We are not liable for any failure or delay caused by something outside our reasonable control, including failures of Apple, Cloudflare, push services, the internet or power; attacks on the service; changes in the law or government action; and natural events.
 
 ## Ending and deletion
 
@@ -156,11 +185,11 @@ These apply when a business shares a workplace through ShiftOnce.
 
 **Roles.** The business decides what staff information to put in and why, and is responsible for it (the "controller"). We process it only to provide ShiftOnce to the business (the "processor"). For manager sign-in, purchase records and running the service, we are responsible.
 
-**What we process.** About managers and staff: manager sign-in id and display name; staff names as typed by the business or the staff member; positions, locations and optional weekly maximum hours; shifts, breaks and notes; requests (taking, offering and trading shifts, and time off with dates and a type); recurring unavailable times; posts and who read them; who opened a published week; clock entries with server times, any late-sent phone time, on-site check results and manager corrections; shift reminder texts; calendar files; hashed keys; push notification addresses; and each site's own map point and radius. How long each is kept is in the [privacy policy](privacy-policy.md).
+**What we process.** About managers and staff: manager sign-in id and display name; staff names as typed by the business or the staff member; positions, locations and optional weekly maximum hours; shifts, breaks and notes; requests (taking, offering and trading shifts, and time off with dates and a type); recurring unavailable times; posts and who read them; who opened a published week; clock entries with server times, any late-sent phone time, on-site check results and manager corrections; shift reminder texts; calendar files; device and sign-in keys; push notification addresses; and each site's own map point and radius. How long each is kept is in the [privacy policy](privacy-policy.md).
 
 **Instructions.** We process this information only on the business's instructions, which are its managers' settings and actions in ShiftOnce and these terms. We do not use it for advertising, analytics, profiling or selling, or for any purpose of our own beyond running, securing and supporting ShiftOnce. If the law requires us to do something else with it, we will tell the business first unless the law forbids that.
 
-**Security.** As described in "Security and what we are not responsible for" above. Only Akshay Pilankar has access to the ShiftOnce server and its hosting account, and only to run, secure or support ShiftOnce, or when the business asks for help.
+**Security.** As described in "Security, and what we are not responsible for" above. Access to the ShiftOnce server and its hosting account is limited to what is needed to run, secure or support ShiftOnce, or to help the business when it asks.
 
 **Sub-processors.** Cloudflare, Inc. (hosting, database and the staff web page), Apple Inc. (Sign in with Apple, App Store purchases, notifications to iPhone and iPad) and browser push services run by Google, Mozilla, Apple and Microsoft (notifications to the web page). We will announce a new sub-processor on the support page at least 30 days before using it. A business that objects can delete its workplace.
 
@@ -173,6 +202,23 @@ These apply when a business shares a workplace through ShiftOnce.
 ## Privacy
 
 How ShiftOnce handles information is set out in the [privacy policy](privacy-policy.md), published at [shiftonce.msme-connect.com/privacy](https://shiftonce.msme-connect.com/privacy).
+
+## Governing law and disputes
+
+These terms, and any dispute about ShiftOnce, are governed by the laws of India. The courts at Mumbai, India have exclusive jurisdiction.
+
+Before starting any claim, write to us at the address under Contact and give us 30 days to put the matter right. To the extent the law allows, a claim may be brought only by you on your own behalf, not as part of a group or class.
+
+If the law where you live gives you rights that cannot be given up by agreement, these terms do not take them away.
+
+## General
+
+- These terms, the Standard EULA and the privacy policy are the whole agreement between you and us about ShiftOnce. They replace anything said elsewhere, including in the app's description or on any other page.
+- If a court finds part of these terms cannot be enforced, that part applies as far as the law allows and the rest stays in force.
+- If we do not enforce a term at once, we can still enforce it later.
+- We may transfer these terms together with ShiftOnce to someone who takes over the service. You may not transfer them without our written agreement.
+- The sections on security, warranties, liability, disputes, claims against us and governing law continue to apply after you stop using ShiftOnce.
+- Apple is not a party to these terms and is not responsible for ShiftOnce or for supporting it. Apple and its subsidiaries may rely on these terms as third-party beneficiaries.
 
 ## Contact
 
