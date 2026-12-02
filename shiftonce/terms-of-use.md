@@ -150,6 +150,10 @@ The only promises we make are the ones written out in these terms.
 
 ShiftOnce is priced low, and offered to staff at no charge, on the basis of these exclusions and this limit.
 
+**If you are a consumer in Australia.** Our services come with guarantees that cannot be excluded under the Australian Consumer Law. Nothing in these terms excludes, restricts or changes those guarantees or any other right you have under that law. Where that law allows us to limit what we owe for failing to meet a guarantee, it is limited to supplying the service again or paying the cost of having it supplied again.
+
+**If you are a consumer elsewhere**, for example in the European Union or the United Kingdom, you keep the rights that the consumer law of the country where you live says cannot be taken away by a contract, and nothing in these terms limits them.
+
 ## Disputes between a business and its staff
 
 We are not a party to the relationship between a business and the people who work for it. We are not anyone's employer, agent, payroll provider or record keeper. Any disagreement about schedules, hours, breaks, time off, pay, records or how a business uses ShiftOnce is between the business and its staff, and neither will bring a claim against us about it.

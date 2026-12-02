@@ -155,7 +155,15 @@ ShiftOnce is a tool for businesses and is not directed at children under 13. We 
 
 ## Your rights
 
-Depending on where you live, for example in the UK, Canada or some US states, you may have the right to see, correct, delete or get a copy of your information, or to object to how it is used. Staff should usually contact their employer first. You can also contact us, and you may complain to your local data protection authority.
+Depending on where you live, for example in the UK, Canada, Australia, India or some US states, you may have the right to see, correct, delete or get a copy of your information, or to object to how it is used. Staff should usually contact their employer first. You can also contact us, and you may complain to your local data protection authority.
+
+## If you are in the European Economic Area, the United Kingdom or Switzerland
+
+**Why we are allowed to use your information.** We use the information described in this policy to provide ShiftOnce to you or to the business you work for (carrying out our agreement with you, or the business's own lawful reasons for scheduling its staff), to keep the service working and safe (our legitimate interest), and to meet legal duties. Where ShiftOnce asks for a permission on your phone, such as location or notifications, it is used only if you allow it, and you can withdraw it at any time in your phone's settings.
+
+**Information leaving your country.** ShiftOnce is run from India and its database is held in North America, so your information is handled outside the European Economic Area, the United Kingdom and Switzerland. Our hosting provider, Cloudflare, handles it under its data processing terms, which include the European Commission's standard contractual clauses and the United Kingdom's addendum to them.
+
+**Your rights.** You can ask to see your information, have it corrected or deleted, receive a copy you can take elsewhere, have its use restricted, or object to its use. Staff should usually ask their employer first, because the employer decides what is kept about them; we will help the employer answer. You can also complain to the data protection authority where you live.
 
 ## Changes
 
