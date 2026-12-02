@@ -1,6 +1,6 @@
 # ShiftOnce Privacy Policy
 
-*Effective 23 November 2026*
+*Effective 2 December 2026*
 
 ShiftOnce is made by Akshay Pilankar ("we", "us"). It is a staff scheduling app for businesses: managers build the schedule on iPhone or iPad, and staff see it on a web page or in the app. This policy explains what ShiftOnce holds, why, for how long, and how to remove it. It is published at [shiftonce.msme-connect.com/privacy](https://shiftonce.msme-connect.com/privacy).
 

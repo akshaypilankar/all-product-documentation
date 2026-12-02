@@ -1,6 +1,6 @@
 # ShiftOnce Terms of Use
 
-*Effective 23 November 2026*
+*Effective 2 December 2026*
 
 ShiftOnce is made by Akshay Pilankar, an individual developer based in Mumbai, India ("we", "us"). It helps a business plan staff shifts, share the schedule with its team, handle shift and time-off requests, post announcements and record clocked time. These terms cover the ShiftOnce app for iPhone and iPad, the staff web page at shiftonce.msme-connect.com and the server behind them.
 
