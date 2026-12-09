@@ -12,11 +12,13 @@ When reporting a problem, these help: your iPhone or iPad model, its iOS version
 4. Build the week in the **Schedule** tab, or copy last week from the week menu.
 5. Print or export whenever you like. None of this needs an account or a purchase.
 
+**Set up with AI (beta).** On iPhones and iPads that can run Apple Intelligence, with iOS or iPadOS 26 or later, you can tap **Set up with AI** on the first screen and describe your business in your own words. Apple Intelligence writes a draft on your device of your workplace's name, locations, positions and staff. Check it and change anything that is wrong before you tap Create, because the draft can contain mistakes. Your description is not sent to us. If the button is missing or says Apple Intelligence is off or not ready, use **Create your workplace** instead.
+
 Want to look around first? On the first screen, tap **Try with a sample team**.
 
 ## Sharing with your team
 
-Sharing needs the workplace's owner to have a plan. In **Settings**, first sign in with Apple under **Account**. Then, under **Your plan**, tap **Choose a plan** to see the yearly plan (first month free) and the one-time purchase. Then, under **Sharing**, tap **Turn on sharing**. Your workplace is copied to the ShiftOnce server so staff and other managers can see it.
+Sharing needs the workplace's owner to have a plan. In **Settings**, first sign in with Apple under **Account**. Then, under **Your plan**, tap **Choose a plan** to see the yearly plan (first month free) and pay once, which includes 5 years of sharing. Then, under **Sharing**, tap **Turn on sharing**. Your workplace is copied to the ShiftOnce server so staff and other managers can see it.
 
 One plan covers every workplace you share, up to 5, each with up to 100 active staff. Other managers and your staff never pay.
 
@@ -67,18 +69,24 @@ ShiftOnce limits how fast requests can be made, to protect everyone's workplace.
 
 ## When the plan ends
 
-If the free month or yearly plan ends (a yearly plan gets 3 extra days in case Apple's renewal notice is late), or a purchase is refunded, and there is no one-time purchase, the owner's shared workplaces become read-only on the server. Nothing is deleted at that point.
+If the free month, the yearly plan or pay once ends (a yearly plan gets 3 extra days in case Apple's renewal notice is late), or a purchase is refunded, and no other plan is active, the owner's shared workplaces become read-only on the server. Before pay once ends, the owner gets a reminder 30 days and again 7 days ahead. Nothing is deleted at that point.
 
 - **Managers** see "This workplace is read-only until you choose a plan." (owner) or "This workplace is read-only until its owner has a plan; ask the owner." (other managers) in the **Schedule** tab, with **See plans** for the owner. You can still plan and export on your own device. You cannot publish, share edits, invite managers, change the staff link, approve staff or requests, or post.
 - **Staff** still see the schedule already published, and their calendar link keeps working. They cannot join, send requests, change availability, or clock in and out until the plan is renewed.
 - **To fix it,** the owner renews or buys on the plan screen, or taps **Restore Purchases**. Everything works again straight away.
 - **After 12 months** with no plan, the workplace is removed from the server with everything in it. Managers get a notification 30 days and again 7 days before. Each manager's device keeps its own copy.
 
+## Pay once
+
+Pay once is paid one time and never renews or charges again. It includes 5 years of sharing from the day you buy. Buying it again while it is running adds 5 years to the end date, and you can switch to the yearly plan at any time.
+
+Bought the one-time purchase before ShiftOnce 1.1.0? It keeps the terms it was bought under. Restore Purchases attaches it on a new device.
+
 ## Cancelling the yearly plan
 
 Apple handles the yearly plan. On iPhone or iPad: **Settings › your name › Subscriptions › ShiftOnce › Cancel Subscription**. Cancel at least 24 hours before the renewal date to avoid the next charge. The plan stays active until the end of the period you paid for.
 
-Bought the one-time purchase while a yearly plan was running? Apple does not cancel the yearly plan for you. Cancel it in the same screen.
+Chose pay once while a yearly plan was running? Apple does not cancel the yearly plan for you. Cancel it in the same screen.
 
 - **Refunds** are handled by Apple at [reportaproblem.apple.com](https://reportaproblem.apple.com).
 - **New phone?** Sign in with Apple on the new device and your workplaces come back. Tap **Restore Purchases** on the plan screen if needed.

@@ -1,6 +1,6 @@
 # ShiftOnce Privacy Policy
 
-*Effective 2 December 2026*
+*Effective 10 December 2026*
 
 ShiftOnce is made by Akshay Pilankar ("we", "us"). It is a staff scheduling app for businesses: managers build the schedule on iPhone or iPad, and staff see it on a web page or in the app. This policy explains what ShiftOnce holds, why, for how long, and how to remove it. It is published at [shiftonce.msme-connect.com/privacy](https://shiftonce.msme-connect.com/privacy).
 
@@ -26,6 +26,8 @@ A manager can build, edit, print and export schedules with no account and no pur
 If a manager adds staff from Contacts, the app receives only the first and last names of the people picked. It does not ask for access to the whole address book, and never reads phone numbers or email addresses.
 
 The staff web page and staff mode in the iPhone app save the last schedule on the phone, so it opens without a signal. The next-shift widget on iPhone reads a small file, kept on the phone, holding only that person's next shifts. Nothing extra is sent to us for the widget.
+
+A manager can choose to set up a new workplace with AI (in beta). It uses Apple Intelligence on the manager's iPhone or iPad. The description the manager types is not sent to us and is not kept after the draft is written. Nothing is made until the manager checks the draft and taps Create; the workplace it makes is then like any other.
 
 ## What we hold when a business shares its schedule
 

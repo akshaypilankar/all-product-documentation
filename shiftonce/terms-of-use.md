@@ -1,6 +1,6 @@
 # ShiftOnce Terms of Use
 
-*Effective 2 December 2026*
+*Effective 10 December 2026*
 
 ShiftOnce is made by Akshay Pilankar, an individual developer based in Mumbai, India ("we", "us"). It helps a business plan staff shifts, share the schedule with its team, handle shift and time-off requests, post announcements and record clocked time. These terms cover the ShiftOnce app for iPhone and iPad, the staff web page at shiftonce.msme-connect.com and the server behind them.
 
@@ -29,20 +29,21 @@ ShiftOnce is a tool for businesses. It is not meant for personal or household us
 
 | Option | Price (US) | What you get |
 | --- | --- | --- |
-| Yearly plan | $6.99 a year, first month free | Everything shared, for all your shared workplaces, while the plan is active |
-| One-time purchase | $29.99 once. Staff link guaranteed for at least 5 years | Everything shared, for all your shared workplaces, unlocked permanently unless refunded |
+| Yearly plan | $11.99 a year, first month free | Everything shared, for all your shared workplaces, while the plan is active |
+| Pay once | $49.99 once. Includes 5 years of sharing | Everything shared, for all your shared workplaces, for 5 years from the purchase date |
 
 Prices in other countries are set in local currency by the App Store and shown before you buy.
 
 - **Renewal.** The yearly plan renews automatically each year at the price shown, until you cancel. The free month is once per Apple Account. If you do not cancel at least 24 hours before the free month or a year ends, Apple charges for the next year. Cancel at any time in your Apple Account's subscription settings. The plan stays active until the end of the period you paid for.
-- **Buying the one-time purchase while a yearly plan is running.** Apple does not cancel the yearly plan for you. The app tells you so and links to Apple's subscription settings.
+- **Pay once.** It is paid once and never renews or charges again. It covers 5 years from the purchase date. Before it ends, the app reminds you, and you can buy it again or choose the yearly plan to carry on. Buying it again while it is running adds 5 years to the current end date.
+- **Buying pay once while a yearly plan is running.** Apple does not cancel the yearly plan for you. The app tells you so and links to Apple's subscription settings.
 - **Refunds** are handled by Apple under its own policies: [reportaproblem.apple.com](https://reportaproblem.apple.com).
 - **Handing a workplace over.** If the owner makes another manager the owner, the workplace follows the new owner's plan.
 - **Deleting your account.** Deleting your manager account deletes our record of your purchase, not the purchase itself. Sign in again later with the same Apple Account and tap **Restore Purchases** to attach it again. Deleting your account does not cancel a yearly plan; cancel it in your subscription settings.
 
 ### When there is no active plan
 
-If the free month or yearly plan ends, or a purchase is refunded, and there is no one-time purchase, the owner's shared workplaces become read-only on the server. A yearly plan stays active for 3 days after its end date, in case Apple's renewal notice is late.
+If the free month, the yearly plan or pay once ends, or a purchase is refunded, and no other plan is active, the owner's shared workplaces become read-only on the server. A yearly plan stays active for 3 days after its end date, in case Apple's renewal notice is late.
 
 - Managers cannot publish, share edits with other managers, invite managers, change the staff link, approve staff or requests, or post.
 - Staff cannot join, send requests, change availability, or clock in and out.
@@ -52,17 +53,18 @@ Nothing is deleted at that point. Buying or renewing a plan makes the workplaces
 
 A workplace whose owner has had no active plan for 12 months is deleted from our server, with everything in it. The owner and the other managers are sent a notification 30 days and again 7 days before. Like all notifications, these are best effort. Each manager's device keeps its own copy.
 
-## The one-time purchase and the 5-year staff link guarantee
+## Pay once, and what we guarantee
 
-When you buy the one-time purchase, we guarantee that the staff link for your workplaces keeps working for at least 5 years from the purchase date. The guarantee does not apply to a purchase that Apple has refunded or revoked.
+The app's planning and printing are yours to keep on your own devices, with no purchase. Sharing runs on our server, and that is what a plan pays for. With pay once, we guarantee that sharing (the staff link, notifications, syncing between managers and the time clock) works for your workplaces for the 5 years it covers, counted from the purchase date. The guarantee does not apply to a purchase that Apple has refunded or revoked.
 
-- **After the 5 years.** Your one-time purchase stays unlocked, and the staff link keeps working for as long as we run the service. What ends after 5 years is the guarantee, not your access.
-- **If we ever shut the service down,** we will give at least 6 months' notice on the support page and, where we can, in the app. During that time you can export your schedules and clocked time. After shutdown, the planning app keeps working on your own devices: you can still build, print and export schedules. Shared features (the staff link, notifications, syncing between managers and the time clock) stop.
-
-- **If we cannot meet the guarantee.** If the staff link for your workplaces stops working for good within the 5 years, for a reason within our control, write to us at the address under Contact. We will either restore it or refund the part of what you paid for the one-time purchase that matches the time left of the 5 years, counted in whole months. That refund is your only remedy, and our whole liability, for the guarantee.
+- **If we cannot meet the guarantee.** If sharing stops working for good before your 5 years end, for a reason within our control, write to us at the address under Contact. We will either restore it or refund the part of what you paid that matches the time left, counted in whole months. That refund is your only remedy, and our whole liability, for the guarantee.
+- **Time you choose not to use.** We do not refund pay once for time you choose not to use. Refund requests for the purchase itself are handled by Apple under its own policies.
 - **What is not a failure of the guarantee.** Ordinary outages and maintenance; a workplace that is read-only, suspended or deleted under these terms; a staff link the business itself replaced or turned off; and events outside our reasonable control.
+- **If we ever shut the service down,** we will give at least 6 months' notice on the support page and, where we can, in the app. During that time you can export your schedules and clocked time. After shutdown, the planning app keeps working on your own devices: you can still build, print and export schedules. Shared features stop.
 
-The one-time purchase does not promise that the shared service will run without end. The promise is the 5-year guarantee above, and nothing more.
+### One-time purchases bought before 1.1.0
+
+The one-time purchase sold before ShiftOnce 1.1.0 keeps the terms it was bought under: everything shared stays unlocked, the staff link is guaranteed for at least 5 years from the purchase date, and after that it keeps working for as long as we run the service. What ends after 5 years is the guarantee, not the access. The remedy above applies to it in the same way. It does not promise that the shared service will run without end.
 
 ## Limits
 
