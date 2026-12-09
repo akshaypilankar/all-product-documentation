@@ -12,9 +12,9 @@ When reporting a problem, these help: your iPhone or iPad model, its iOS version
 4. Build the week in the **Schedule** tab, or copy last week from the week menu.
 5. Print or export whenever you like. None of this needs an account or a purchase.
 
-**Set up with AI (beta).** On iPhones and iPads that can run Apple Intelligence, with iOS or iPadOS 26 or later, you can tap **Set up with AI** on the first screen and describe your business in your own words. Apple Intelligence writes a draft on your device of your workplace's name, locations, positions and staff. Check it and change anything that is wrong before you tap Create, because the draft can contain mistakes. Your description is not sent to us. If the button is missing or says Apple Intelligence is off or not ready, use **Create your workplace** instead.
+**Set up with AI (beta).** On iPhones and iPads that can run Apple Intelligence, with iOS or iPadOS 26 or later, you can tap **I manage a team** on the first screen, then **Set up with AI**, and describe your business in your own words. Apple Intelligence writes a draft on your device of your workplace's name, locations, positions and staff. Check it and change anything that is wrong before you tap Create, because the draft can contain mistakes. Your description is not sent to us. If the button is missing or says Apple Intelligence is off or not ready, use **Create your workplace** instead.
 
-Want to look around first? On the first screen, tap **Try with a sample team**.
+Want to look around first? Tap **I manage a team** on the first screen, then **Try with a sample team**.
 
 ## Sharing with your team
 
@@ -65,7 +65,7 @@ Open it from the **Schedule** tab: **Clocked time**.
 
 ## "Try again later"
 
-ShiftOnce limits how fast requests can be made, to protect everyone's workplace. Wait a minute and try again. A person can start up to 20 clock entries a day; breaks and clock-outs are never refused. If it keeps happening, email us.
+Wait a minute and try again. If it keeps happening, email us.
 
 ## When the plan ends
 
@@ -79,6 +79,8 @@ If the free month, the yearly plan or pay once ends (a yearly plan gets 3 extra 
 ## Pay once
 
 Pay once is paid one time and never renews or charges again. It includes 5 years of sharing from the day you buy. Buying it again while it is running adds 5 years to the end date, and you can switch to the yearly plan at any time.
+
+Pay once is sold from ShiftOnce 1.1.0. For the 5 years it covers, we guarantee that sharing (the staff link, notifications, syncing between managers and the time clock) keeps working for your workplaces. If it stops working for good before then, for a reason within our control, we restore it or refund the part of what you paid that matches the time left. The [terms of use](terms-of-use.md) set out the details.
 
 Bought the one-time purchase before ShiftOnce 1.1.0? It keeps the terms it was bought under. Restore Purchases attaches it on a new device.
 

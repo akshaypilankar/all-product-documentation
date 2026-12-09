@@ -70,7 +70,7 @@ The one-time purchase sold before ShiftOnce 1.1.0 keeps the terms it was bought 
 
 - Up to 100 active staff per workplace, up to 20 managers per workplace, and up to 5 shared workplaces per owner.
 - The server keeps weekly schedules for 99 days from the start of each week (about 13 weeks), and requests, posts and clock entries for 13 weeks. Approved time off is kept for 400 days. Older weeks stay on manager devices that already had them, and in exports.
-- To protect the service, the server limits how often it can be called. If you hit a limit, the app or page asks you to try again later. A person can start up to 20 clock entries a day; breaks and clock-outs are never refused.
+- If the app or page asks you to try again later, wait a minute and try again.
 - Other technical limits apply, such as the size of a schedule and the number of open requests. The app tells you if you reach one.
 
 ## Acceptable use
@@ -148,7 +148,7 @@ The only promises we make are the ones written out in these terms.
 
 ## Limit of liability
 
-**To the fullest extent the law allows, and subject to "The limits of this section" above, our total liability to you for all claims about ShiftOnce taken together, whatever their basis, is limited to the greater of (a) the amount you paid us for ShiftOnce in the 12 months before the event that led to the claim and (b) US $30.** Having more than one claim does not raise this limit.
+**To the fullest extent the law allows, and subject to "The limits of this section" above, our total liability to you for all claims about ShiftOnce taken together, whatever their basis, is limited to the greater of (a) the amount you paid us for ShiftOnce in the 12 months before the event that led to the claim and (b) US $30.** Having more than one claim does not raise this limit. This limit does not reduce a refund we owe under "Pay once, and what we guarantee".
 
 ShiftOnce is priced low, and offered to staff at no charge, on the basis of these exclusions and this limit.
 
