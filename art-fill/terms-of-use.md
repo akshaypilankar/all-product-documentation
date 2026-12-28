@@ -1,6 +1,6 @@
 # art-fill Terms of Use
 
-*Last updated: 20 November 2026*
+*Last updated: 28 December 2026*
 
 These terms cover your use of art-fill, a paint-by-numbers app for iPad. They sit alongside Apple's [Licensed Application End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/), which applies to every app downloaded from the App Store, this one included. Where the two disagree, Apple's agreement wins.
 
@@ -8,11 +8,11 @@ These terms cover your use of art-fill, a paint-by-numbers app for iPad. They si
 
 ## Free to start
 
-art-fill is free to download. Girl with a Pearl Earring can be painted start to finish and saved to Photos without paying anything, and so can each seasonal painting during its season: Autumn Birches (September to November), Halloween Greetings (October), Goddess Lakshmi (October and November) and Winter (December to February). A sample painting you have started stays open to you after its season ends, and after any change to which paintings are free.
+art-fill is free to download. Red Fuji can be painted start to finish and saved to Photos without paying anything, and so can each seasonal painting during its season: Autumn Birches (September to November), Halloween Greetings (October), Goddess Lakshmi (October and November), Winter (December to February), Almond Blossom (March to May) and Garden at Sainte-Adresse (June to August). Your first canvas from your own photo is free too: it is yours to paint, finish and save, at any level of detail, and it is used up when that canvas is made. A sample painting you have started stays open to you after its season ends, and after any change to which paintings are free.
 
 ## The Full Version
 
-The Full Version is a one-time in-app purchase. It adds your own photos, as many as you like, and every other sample painting. It is not a subscription: it is paid for once, does not renew, and is never charged again.
+The Full Version is a one-time in-app purchase. It adds as many more of your own photos as you like, and every other sample painting. It is not a subscription: it is paid for once, does not renew, and is never charged again.
 
 The price is shown in the app before you buy. Payment is taken by Apple and charged to your Apple Account, on Apple's terms.
 
@@ -28,7 +28,7 @@ Photos you choose and paintings you make are yours. They stay on your iPad; we n
 
 ## The sample paintings
 
-The sixteen sample paintings are reproductions of works in the public domain. The numbered canvases made from them are part of the app.
+The sample paintings are reproductions of works in the public domain. The numbered canvases made from them are part of the app.
 
 ## Children
 

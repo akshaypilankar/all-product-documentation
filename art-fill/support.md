@@ -16,20 +16,25 @@ it went wrong.
 
 ## Getting started
 
-**Starting free.** Girl with a Pearl Earring is on the first screen and free to
-paint, start to finish, along with any seasonal painting that is in season. Tap
-one to begin.
+**Starting free.** Red Fuji is on the first screen and free to paint, start to
+finish, along with any seasonal painting that is in season. Tap one to begin.
+Your first photo is free to paint too.
 
-**Making a canvas from your own photo** (full version). Tap **Choose Photo** and
-pick any picture. Converting it
+**Making a canvas from your own photo.** Tap **Choose a Photo** and pick any
+picture. The first one is free; after that it is part of the full version. Converting it
 takes a few seconds. Pick **Relaxing**, **Balanced** or **Detailed** first:
 that sets how many areas the picture is broken into. Relaxing gives fewer,
 larger areas; Detailed gives more colours and finer work.
 
+**Small faces in a group photo.** When faces are small, the card offers
+**Whole Photo** and **Closer**. Closer crops to the people from the waist up, so
+their faces are large enough to paint well.
+
 **Painting.** Pick a colour from the numbered swatches along the bottom, then a
 tool from the strip on the left:
 
-- **Fill**, the top button. Tap an area to fill the whole of it.
+- **Fill**, the top button. Tap an area to fill the whole of it, or drag across
+  the canvas to fill every area of that colour you pass over.
 - **Brush**, drag on the canvas to paint by hand.
 - **Eraser**, drag to lift paint off again.
 
@@ -48,13 +53,13 @@ Pencil is drawing.
 ## Free and full version
 
 **What is free?**
-Girl with a Pearl Earring, all year. Each seasonal painting is free in its
-season: Autumn Birches (September to November), Halloween Greetings (October), Goddess Lakshmi (October and November) and Winter (December to February). Paint them start to finish and save them to
+Red Fuji, all year, and your first canvas from your own photo. Each seasonal
+painting is free in its season: Autumn Birches (September to November), Halloween Greetings (October), Goddess Lakshmi (October and November), Winter (December to February), Almond Blossom (March to May) and Garden at Sainte-Adresse (June to August). Paint them start to finish and save them to
 Photos; nothing in them is held back. A painting you have already started stays
 open, even after its season ends.
 
 **What does the full version add?**
-Your own photos, as many as you like, and every other classic painting, the
+As many more of your own photos as you like, and every other classic painting, the
 ones with a padlock. It is one purchase: no subscription, no ads, nothing
 else to buy.
 
@@ -113,6 +118,9 @@ first.
 **Does it work offline?**
 Painting always does. Only buying or restoring the full version needs a
 connection, because that goes through the App Store.
+
+**How do I turn the music off?**
+Tap the speaker at the top of the canvas. The app remembers your choice.
 
 ## Requirements
 

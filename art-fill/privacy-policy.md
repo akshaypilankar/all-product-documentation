@@ -1,6 +1,6 @@
 # art-fill Privacy Policy
 
-*Last updated: 11 October 2026*
+*Last updated: 28 December 2026*
 
 art-fill does not collect any data about you.
 
@@ -53,8 +53,9 @@ Your paintings are stored on your iPad, inside the app's own storage, so you
 can come back to them. Each is kept with the photo it was made from and with
 the small pictures art-fill takes as you paint, which a timelapse video is made
 from. They are included in your device backup if you back up your iPad, and
-they are deleted when you delete the painting or the app. Nothing is stored
-anywhere else.
+they are deleted when you delete the painting or the app. art-fill also keeps a
+small note, on your iPad only, that your free first photo has been used.
+Nothing is stored anywhere else.
 
 ## Purchases
 
